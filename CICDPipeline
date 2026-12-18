@@ -1,0 +1,4 @@
+note
+1.In yml file add ur baseurl ,username ,PASSWORD
+2.In top give your github ID and projectURL it s very imp else other repositry will get run
+3. in githb actiions what name you wan for pipeline is based on what you have written in yml file so if you want to change you can by changing the name in yml file

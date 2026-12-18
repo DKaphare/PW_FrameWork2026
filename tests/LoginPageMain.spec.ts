@@ -3,7 +3,7 @@ import { csvHelper } from "../src/utils/csvHelper";
 import { excelHelper } from "../src/utils/excelHelper";
 import { JSONHelper } from "../src/utils/JSONHelper";
 
-test.beforeEach(async({LP})=>{
+test.beforeEach(async({LP})=>{   
     await LP.gotoLoginPage();
    await LP.doLogin(process.env.USERNAME1!,process.env.PASSWORD1!);
 })

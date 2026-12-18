@@ -6,6 +6,7 @@ CI ? 2:0 mean if CI is true the it will run 2 times if it is false then it will 
 
 ********************Headless Mode For CI *******************
 >>alaways running case in CI CD always run headless mode
+headless come under(PW.config.ts)
 headless:!process.env.CI ? false:true, >> here we are giving not condition so in local machine it will take false value and for CI condiotn it will take true value
 ********ideally whenever we are giving ternary operator and if it fails due to not symbol it will go to 2nd condition and 2nd conditon is headless -true
 headless:!process.env.CI ? false:true, 
@@ -37,7 +38,7 @@ reporter: process.env.CI
 
   ],
   
-here we are keeping same array for bith true and false condition 
+here we are keeping same array for both true and false condition 
 which will make run the report even if in true condition or false
 
 //Refer this format for syntax , keeping colon in between the array (for reporting CI)  
